@@ -1,0 +1,101 @@
+State,Region,Product Category,Product Name,Quantity,Price per Unit,Sales Amount
+Maharashtra,West,Furniture,Table,6,4016.25,24097.5
+Tamil Nadu,South,Stationery,Ruler,9,3801.85,34216.65
+Karnataka,South,Stationery,Ruler,11,3594.07,39534.77
+Tamil Nadu,South,Clothing,Dress,9,4487,40383
+Maharashtra,West,Groceries,Lentils,17,1240.77,21093.09
+Tamil Nadu,South,Stationery,Eraser,7,4772.29,33406.03
+Karnataka,South,Electronics,Headphones,5,2196.99,10984.95
+Gujarat,West,Clothing,Dress,5,967.6,4838
+Tamil Nadu,South,Stationery,Ruler,18,3128.59,56314.62
+Tamil Nadu,South,Furniture,Table,10,2754.3,27543
+Gujarat,West,Electronics,Laptop,19,4896.31,93029.89
+Karnataka,South,Clothing,Pants,19,4562.02,86678.38
+Maharashtra,West,Stationery,Eraser,6,4231.77,25390.62
+Gujarat,West,Clothing,Shirt,20,1027.53,20550.6
+Maharashtra,West,Clothing,Pants,7,1257.34,8801.38
+Delhi,North,Clothing,Shirt,9,2634.14,23707.26
+Maharashtra,West,Furniture,Table,11,4509.49,49604.39
+Gujarat,West,Groceries,Rice,3,2738.83,8216.49
+Maharashtra,West,Clothing,Dress,10,4247.74,42477.4
+Karnataka,South,Stationery,Eraser,3,1133.19,3399.57
+Delhi,North,Electronics,Laptop,6,623.22,3739.32
+Tamil Nadu,South,Furniture,Shelf,8,1504.45,12035.6
+Tamil Nadu,South,Groceries,Lentils,19,2398.65,45574.35
+Maharashtra,West,Furniture,Chair,8,2774.1,22192.8
+Maharashtra,West,Groceries,Rice,23,3424.48,78763.04
+Madhya Pradesh,Central,Electronics,Laptop,15,3151.7,47275.5
+Maharashtra,West,Stationery,Notebook,11,1750.42,19254.62
+Gujarat,West,Clothing,Dress,3,2209.67,6629.01
+Rajasthan,North,Clothing,Saree,9,4132.08,37188.72
+Uttar Pradesh,North,Groceries,Lentils,13,854.6,11109.8
+Delhi,North,Groceries,Sugar,19,1365.3,25940.7
+Tamil Nadu,South,Furniture,Chair,25,1802.25,45056.25
+Tamil Nadu,South,Stationery,Ruler,13,1750.88,22761.44
+Rajasthan,North,Stationery,Pen,12,1442.78,17313.36
+Delhi,North,Furniture,Cabinet,21,1270.12,26672.52
+Gujarat,West,Stationery,Notebook,13,1714.77,22292.01
+Madhya Pradesh,Central,Stationery,Pen,25,3992.0,99800.0
+Gujarat,West,Furniture,Shelf,13,1704.83,22162.79
+Gujarat,West,Groceries,Sugar,7,3449.47,24146.29
+West Bengal,East,Electronics,Laptop,9,1128.34,10155.06
+Madhya Pradesh,Central,Groceries,Sugar,24,3130.64,75135.36
+Kerala,South,Electronics,Mobile,8,4987.97,39903.76
+Karnataka,South,Groceries,Oil,3,3901.02,11703.06
+Tamil Nadu,South,Stationery,Eraser,22,2399.72,52793.84
+Tamil Nadu,South,Electronics,Tablet,20,4982.55,99651.0
+Madhya Pradesh,Central,Clothing,Saree,1,3561.28,3561.28
+Tamil Nadu,South,Groceries,Sugar,25,3384.33,84608.25
+Tamil Nadu,South,Clothing,Jacket,6,2541.76,15250.56
+Delhi,North,Groceries,Rice,17,4606.83,78316.11
+Delhi,North,Groceries,Flour,7,1187.78,8314.46
+Karnataka,South,Groceries,Flour,1,3195.25,3195.25
+Uttar Pradesh,North,Furniture,Table,12,4454.25,53451.0
+Delhi,North,Stationery,Ruler,8,4451.04,35608.32
+Tamil Nadu,South,Furniture,Desk,3,4900.93,14702.79
+Madhya Pradesh,Central,Stationery,Eraser,22,2638.77,58052.94
+Madhya Pradesh,Central,Stationery,Pen,17,4425.95,75241.15
+West Bengal,East,Stationery,Stapler,25,3784.69,94617.25
+Gujarat,West,Clothing,Jacket,22,3424.45,75337.9
+Uttar Pradesh,North,Groceries,Oil,4,1615.58,6462.32
+Tamil Nadu,South,Clothing,Dress,19,2992.65,56860.35
+Kerala,South,Stationery,Ruler,3,3685.28,11055.84
+Maharashtra,West,Stationery,Ruler,2,4368.36,8736.72
+Tamil Nadu,South,Groceries,Rice,9,3510.4,31593.6
+Gujarat,West,Groceries,Rice,24,4709.81,113035.44
+Kerala,South,Groceries,Oil,8,4030.79,32246.32
+West Bengal,East,Stationery,Ruler,4,3465.42,13861.68
+Rajasthan,North,Electronics,Tablet,15,4387.27,65809.05
+Maharashtra,West,Furniture,Table,13,3776.96,49100.48
+Tamil Nadu,South,Stationery,Eraser,7,2913.29,20393.03
+Karnataka,South,Electronics,Laptop,9,2581.83,23236.47
+Tamil Nadu,South,Electronics,Charger,4,727.65,2910.6
+Madhya Pradesh,Central,Furniture,Table,25,4319.13,107978.25
+Karnataka,South,Electronics,Tablet,16,1461.86,23389.76
+West Bengal,East,Furniture,Chair,13,509.7,6626.1
+West Bengal,East,Clothing,Jacket,10,2403.53,24035.3
+Madhya Pradesh,Central,Electronics,Laptop,7,1835.19,12846.33
+Maharashtra,West,Groceries,Flour,2,3865.89,7731.78
+Maharashtra,West,Furniture,Cabinet,16,2762.83,44205.28
+Madhya Pradesh,Central,Stationery,Ruler,17,860.5,14628.5
+Karnataka,South,Furniture,Cabinet,3,3538.46,10615.38
+Gujarat,West,Electronics,Headphones,19,1607.97,30551.43
+Kerala,South,Furniture,Cabinet,3,2386.51,7159.53
+Kerala,South,Groceries,Flour,11,4706.18,51767.98
+Gujarat,West,Clothing,Shirt,9,2281.04,20529.36
+Delhi,North,Electronics,Mobile,25,4710.8,117770.0
+Maharashtra,West,Electronics,Charger,19,4982.43,94666.17
+Tamil Nadu,South,Groceries,Rice,17,1693.4,28787.8
+Rajasthan,North,Furniture,Chair,12,1782.44,21389.28
+Uttar Pradesh,North,Groceries,Sugar,20,4927.34,98546.8
+Madhya Pradesh,Central,Furniture,Cabinet,10,4692.9,46929.0
+Tamil Nadu,South,Stationery,Pen,4,4503.71,18014.84
+Madhya Pradesh,Central,Stationery,Pen,10,3221.73,32217.3
+Rajasthan,North,Stationery,Pen,17,2698.39,45872.63
+Maharashtra,West,Furniture,Desk,9,698.39,6285.51
+Rajasthan,North,Stationery,Pen,6,3835.54,23013.24
+Madhya Pradesh,Central,Electronics,Charger,1,1003.43,1003.43
+Karnataka,South,Groceries,Lentils,12,3121.29,37455.48
+Karnataka,South,Electronics,Laptop,2,1887.16,3774.32
+Maharashtra,West,Clothing,Shirt,22,1622.88,35703.36
+Tamil Nadu,South,Clothing,Saree,14,4882.27,68351.78
